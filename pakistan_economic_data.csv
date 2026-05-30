@@ -1,0 +1,26 @@
+Year,GDP_USD_Billion,Inflation_Rate_Pct,Exports_USD_Billion,Imports_USD_Billion,GDP_Per_Capita_USD,Unemployment_Rate_Pct,FDI_Inflows_USD_Billion,Trade_Pct_GDP,Trade_Balance_USD_Billion,Export_Growth_Rate_Pct,GDP_Growth_Rate_Pct,Import_Share_Pct_GDP,Export_Share_Pct_GDP,FDI_Growth_Rate_Pct,Country,Region,Income_Group
+2000,99.3,4.37,8.19,10.3,595,7.82,0.31,29.4,-2.11,0.0,0.0,10.37,8.25,0.0,Pakistan,South Asia,Low Income
+2001,106.3,3.15,9.2,10.0,617,7.84,0.38,28.7,-0.8,12.33,7.05,9.41,8.65,22.58,Pakistan,South Asia,Low Income
+2002,111.7,3.54,9.83,10.33,628,8.27,0.82,28.9,-0.5,6.85,5.08,9.25,8.8,115.79,Pakistan,South Asia,Low Income
+2003,118.7,2.92,11.16,11.33,645,8.27,0.53,29.5,-0.17,13.53,6.27,9.55,9.4,-35.37,Pakistan,South Asia,Low Income
+2004,126.3,7.44,12.31,13.24,668,7.69,1.12,31.7,-0.93,10.3,6.4,10.48,9.75,111.32,Pakistan,South Asia,Low Income
+2005,135.5,9.06,14.39,17.84,695,7.69,2.2,35.7,-3.45,16.9,7.28,13.17,10.62,96.43,Pakistan,South Asia,Low Income
+2006,152.4,7.92,16.45,27.66,756,6.18,4.27,41.9,-11.21,14.32,12.47,18.15,10.79,94.09,Pakistan,South Asia,Low Income
+2007,168.0,7.77,17.24,28.75,799,5.57,5.59,39.4,-11.51,4.8,10.24,17.11,10.26,30.91,Pakistan,South Asia,Low Income
+2008,186.5,12.0,20.62,39.96,856,5.17,5.44,42.6,-19.34,19.61,11.01,21.43,11.06,-2.68,Pakistan,South Asia,Lower Middle
+2009,210.8,20.77,19.12,34.82,931,5.46,2.34,38.1,-15.7,-7.27,13.03,16.52,9.07,-56.99,Pakistan,South Asia,Lower Middle
+2010,213.6,11.73,19.68,32.27,918,5.59,2.02,37.3,-12.59,2.93,1.33,15.11,9.21,-13.68,Pakistan,South Asia,Lower Middle
+2011,222.8,13.66,25.35,40.12,924,6.0,1.63,40.9,-14.77,28.81,4.31,18.01,11.38,-19.31,Pakistan,South Asia,Lower Middle
+2012,230.5,9.68,24.71,44.91,930,6.0,1.42,42.7,-20.2,-2.52,3.46,19.48,10.72,-12.88,Pakistan,South Asia,Lower Middle
+2013,244.4,7.36,24.81,45.09,960,6.24,1.46,42.4,-20.28,0.4,6.03,18.45,10.15,2.82,Pakistan,South Asia,Lower Middle
+2014,263.6,8.62,25.12,55.82,1003,6.0,1.87,46.5,-30.7,1.25,7.86,21.18,9.53,28.08,Pakistan,South Asia,Lower Middle
+2015,271.0,4.53,24.09,44.94,1005,5.9,1.22,40.5,-20.85,-4.1,2.81,16.58,8.89,-34.76,Pakistan,South Asia,Lower Middle
+2016,278.9,2.86,22.0,44.75,1004,5.87,2.68,38.5,-22.75,-8.68,2.92,16.05,7.89,119.67,Pakistan,South Asia,Lower Middle
+2017,304.9,4.15,22.63,52.87,1063,5.79,2.75,39.6,-30.24,2.86,9.32,17.34,7.42,2.61,Pakistan,South Asia,Lower Middle
+2018,314.6,3.93,24.77,56.67,1065,5.83,1.89,41.0,-31.9,9.46,3.18,18.01,7.87,-31.27,Pakistan,South Asia,Lower Middle
+2019,278.2,10.58,22.54,49.39,921,4.45,2.22,36.3,-26.85,-9.0,-11.57,17.75,8.1,17.46,Pakistan,South Asia,Lower Middle
+2020,263.7,8.86,22.37,44.58,849,4.65,2.1,35.7,-22.21,-0.75,-5.21,16.91,8.48,-5.41,Pakistan,South Asia,Lower Middle
+2021,347.7,12.15,25.64,56.61,1098,6.31,1.83,35.8,-30.97,14.62,31.85,16.28,7.37,-12.86,Pakistan,South Asia,Lower Middle
+2022,375.4,19.87,31.79,80.05,1161,6.24,1.89,39.2,-48.26,23.99,7.97,21.32,8.47,3.28,Pakistan,South Asia,Lower Middle
+2023,341.5,28.97,27.73,55.25,1035,6.22,1.54,38.3,-27.52,-12.77,-9.03,16.18,8.12,-18.52,Pakistan,South Asia,Lower Middle
+2024,338.2,23.43,28.12,54.21,1012,6.15,1.62,38.7,-26.09,1.41,-0.97,16.03,8.31,5.19,Pakistan,South Asia,Lower Middle

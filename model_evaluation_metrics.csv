@@ -1,0 +1,4 @@
+Model,Target,MAE,RMSE,R2_Score,Accuracy_Pct
+Linear Regression,GDP (USD Billion),13.53,17.97,0.953,94.1
+"ARIMA (2,1,2)",Inflation (%),3.22,4.19,—,67.7
+"ARIMA (1,1,1)",Exports (USD Billion),1.8,2.42,0.8343,91.2
